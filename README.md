@@ -4,6 +4,9 @@ Profissional de Logística com mais de 10 anos de experiência em operações de
 [![Perfil DIO](https://img.shields.io/badge/-Meu%20Perfil%20na%20DIO-30A3DC?style=for-the-badge)](https://web.dio.me/users/henrickcs09?tab=achievements)
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=E94D5F)](henriquecampos.das@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC)](https://www.linkedin.com/in/henriquecampos-das)
-## Estudos: 
+
+## Computação em Nuvem (Cloud Computing)
 [![Azure](https://img.shields.io/badge/azure-3670A0?style=for-the-badge&logo=azure&logoColor=ffdd54)](https://github.com/henriquecripa/resumo-do-lab/blob/main/Azure.md)
+
+##  Linguagem de Programação 
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://github.com/henriquecripa/Python)
